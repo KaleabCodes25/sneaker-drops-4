@@ -17,7 +17,7 @@ public class Sneaker {
     private String model;
     @Column(name = "price")
     private BigDecimal price;
-    @Column(name = "release year")
+    @Column(name = "release_year")
     private int releaseYear;
     @Column(name = "limitedEdition")
     private boolean limitedEdition;

@@ -31,7 +31,7 @@ public class SneakerController {
         Sneaker sneaker = sneakerService.getById(id);
 
         if(sneaker == null){
-            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "No sneaker with this id " + id);
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "No sneaker with this " + id);
         }
         return sneaker;
     }
